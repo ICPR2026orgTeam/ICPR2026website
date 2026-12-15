@@ -1226,3 +1226,11 @@ Bria, Giuseppe Tomasso, and Giovanni Azzarà'
   title: 'Scaling Closed-Loop Feature Channel Configuration with LLMs'
   ws: WS25
   authors: 'Tolgay Atinc Uzun, Radu Timofte and Dmytro Ignatov'
+
+
+- id: 245
+  title: 'XCT-SAM: Sequential Parameter-Efficient Domain Adaptation of SAM for Industrial XCT Defect Segmentation'
+  ws: WS5
+  authors: 'Md Mahedi Hasan, Md Mushfiqur Rahaman, Alan Pachkovskiy, Imtiaz Ahmed, Jeremy Dawson, Srinjoy Das'
+  pdflink: https://arxiv.org/pdf/2607.14287
+
